@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cokkers.app",
+      "sha256_cert_fingerprints": [
+        "9E:0B:FF:17:E1:CF:A3:D9:3D:5C:75:00:C7:F0:CE:B7:B4:99:EB:1A:3D:11:A1:77:90:7C:87:76:BC:0B:60:88"
+      ]
+    }
+  }
+]
